@@ -1,7 +1,7 @@
 # paipan（单文件零依赖版）
 
 八字排盘层：出生时间（公历/农历）转四柱、大运、节气。
-单个 Python 文件、只用标准库，git clone 即用，无需 pip install。
+单个 Python 文件、只用标准库。`pip install bazi-paipan`，或 git clone 即用。
 
 定位：**带出处、带口径、带验证**。
 - 带出处：每个结论可回溯到公开公式与规则（见下「历法自算」），不黑箱。
@@ -11,6 +11,13 @@
 本仓仅含排盘计算，不含任何命理解释与知识库。
 
 ## 用法
+
+```bash
+pip install bazi-paipan
+python3 -m paipan 1990-05-15 10:30
+```
+
+或克隆仓库直接运行：
 
 ```bash
 python3 paipan.py 1990-05-15 10:30
