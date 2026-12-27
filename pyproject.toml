@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bazi-paipan"
+version = "0.1.0"
+description = "Zero-dependency single-file Bazi chart casting (paipan): four pillars, luck cycles, solar terms, true solar time. Calendar layer only, no interpretation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "kinsenam" }]
+keywords = ["bazi", "paipan", "four-pillars", "chinese-calendar", "solar-terms"]
+
+[project.urls]
+Homepage = "https://github.com/kinsenam/bazi-paipan"
+
+[tool.setuptools]
+py-modules = ["paipan"]
